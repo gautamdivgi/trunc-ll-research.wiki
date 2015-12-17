@@ -1,2 +1,0 @@
-# Truncated log logistic research
-

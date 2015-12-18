@@ -7,7 +7,8 @@ Please feel free to use the source code. However, keep in mind that this wasn't 
 If you are using code from here you will need to read the [papers listed](Published Papers). Please cite them in your publications. 
 
 # Research Outline
-The following main areas are being tackled at the moment.
+The following main areas are being tackled at the moment. Detailed page wiki's will be added for newer publications. But the older completed work will not contain the details. Please refer to the papers for information on that. The wiki's will be "abandoned" once there is a publication in progress. If the wiki notes it the reader is generally better off looking at the publication.
+
 ## Commercial Wi-Fi Analysis
 This takes traffic data from the billing system of a commercial Wi-Fi and looks at various aspects of traffic and user behavior. This is generally simple data analysis that is of interest when researchers or companies try to build commercial data products. One specific aspect of this section that stands out is the development of a similarity index for CDF's. Given two empirical CDF's the method allows for an easy determination of how similar (or dissimilar) the distributions are without having to fit them to any well known distributions.
 
@@ -24,4 +25,3 @@ The attractiveness of dPLN is that a generational process can be used to explain
 
 # Conclusions
 This is pretty much the end of all straggler ideas from the Ph.D. thesis. As more come up they will be added here and the wiki will be curated. 
-

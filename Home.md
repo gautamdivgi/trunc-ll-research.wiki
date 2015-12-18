@@ -4,7 +4,7 @@ Welcome to my research wiki. This repo is primarily the source code for all Ph.D
 # Use Policy
 Please feel free to use the source code. However, keep in mind that this wasn't created for industrial use. There could be bugs, etc. Please add issues in the issues log. As always - Caveat Emptor!!!
 
-If you are using code from here you will need to read the papers listed. Please cite them in your publications. 
+If you are using code from here you will need to read the [papers listed](Published Papers). Please cite them in your publications. 
 
 # Research Outline
 The following main areas are being tackled at the moment.

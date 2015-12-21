@@ -16,3 +16,6 @@ The minimum scope of the research will be the following:
 * Results
  * What are the conclusions?
  * What is the significance of the conclusions (for T-LL & for fitting)
+
+# Existing Literature
+The references on the wikipedia page on [MDE](https://en.wikipedia.org/wiki/Minimum_distance_estimation#References) provide several relevant links. One of the most interesting ones is by Dennis D Boos. 

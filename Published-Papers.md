@@ -19,5 +19,20 @@ Here are all the papers that have emanated from the research conducted. This cod
 
 ## User and traffic characteristics of a commercial nationwide Wi-Fi hotspot network
 * Authors: G Divgi & E Chlebus
-* Conference: IEEE PIMRC 2007, 1 - 5
+* Conference: IEEE PIMRC 2007, pp. 1 - 5
 * Links: [IEEE](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4394305), [ResearchGate](https://www.researchgate.net/profile/Gautam_Divgi/publication/224295039_User_and_Traffic_Characteristics_of_a_Commercial_Nationwide_Wi-Fi_Hotspot_Network/links/549cdd3d0cf2d6581ab48821.pdf)
+
+## The impact of Internet access account categories on users and traffic in a commercial nationwide Wi-Fi hotspot network
+* Authors: G Divgi & E Chlebus
+* Conference: IEEE CCNC 2008, pp. 54 - 58
+* Links: [IEEE](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4446316), [ResearchGate](http://www.researchgate.net/profile/Gautam_Divgi/publication/4318380_The_Impact_of_Internet_Access_Account_Categories_on_Users_and_Traffic_in_a_Commercial_Nationwide_Wi-Fi_Hotspot_Network/links/549cdd2d0cf2d6581ab48820.pdf)
+
+## Individual, subscriber population independent metrics for user and traffic characterization of Wi-Fi hotspot networks
+* Authors: G Divgi & E Chlebus
+* Conference: IEEE WCNC 2010, pp. 1 - 6
+* Links: [IEEE](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5506700), [ResearchGate](http://www.researchgate.net/profile/Gautam_Divgi/publication/220972964_Individual_Subscriber_Population_Independent_Metrics_for_User_and_Traffic_Characterization_of_Wi-Fi_Hotspot_Networks/links/549cdd210cf2d6581ab4881f.pdf)
+
+## Characterization of user activity and traffic in a commercial nationwide Wi-Fi hotspot network: Global and individual metrics
+* Authors: G Divgi & E Chlebus
+* Journal: Wireless Networks (Springer), Vol. 19, 2013, pp. 1783 - 1805
+* Links: [Springer](http://link.springer.com/article/10.1007/s11276-013-0558-0), [ResearchGate](http://www.researchgate.net/profile/Gautam_Divgi/publication/257674498_Characterization_of_user_activity_and_traffic_in_a_commercial_nationwide_Wi-Fi_hotspot_network_global_and_individual_metrics/links/549cdcb40cf2b8037138c1a9.pdf)

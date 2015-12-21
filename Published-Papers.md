@@ -36,3 +36,8 @@ Here are all the papers that have emanated from the research conducted. This cod
 * Authors: G Divgi & E Chlebus
 * Journal: Wireless Networks (Springer), Vol. 19, 2013, pp. 1783 - 1805
 * Links: [Springer](http://link.springer.com/article/10.1007/s11276-013-0558-0), [ResearchGate](http://www.researchgate.net/profile/Gautam_Divgi/publication/257674498_Characterization_of_user_activity_and_traffic_in_a_commercial_nationwide_Wi-Fi_hotspot_network_global_and_individual_metrics/links/549cdcb40cf2b8037138c1a9.pdf)
+
+## Characterization and Modeling of a Commercial Nationwide Wi-Fi Hotspot Network
+* Authors: G Divgi
+* Thesis: Ph.D. Thesis, Illinois Institute of Technology, 2014
+* Links: [IIT Chicago](http://repository.iit.edu/handle/10560/3456)
